@@ -24,13 +24,13 @@ export class UserComponent implements OnInit {
     this.initUser();
     utils.ifVisible(this, this.target.nativeElement, 80, this.activate);
     // Disabled easter egg for the moment
-    if (false) {
+    if (true) {
       utils.ifElseVisible(
         this,
         this.target.nativeElement,
         70,
         this.easterEggOff,
-        this.easterEggOn
+        this.easterEggOn,
       );
     }
   }

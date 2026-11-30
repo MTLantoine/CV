@@ -10,16 +10,12 @@ export class ContactService {
     [
       new models.License(
         "B",
-        new models.Picture("./assets/pic/car.png", "car")
+        new models.Picture("./assets/pic/car.png", "car"),
       ),
       new models.License(
         "A",
-        new models.Picture("./assets/pic/bike.png", "bike")
+        new models.Picture("./assets/pic/bike.png", "bike"),
       ),
-      new models.License(
-        "Côtier",
-        new models.Picture("./assets/pic/boat.png", "boat")
-      ),
-    ]
+    ],
   );
 }
